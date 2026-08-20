@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T12:56:32.926598+00:00",
+  "_captured_run_id": "r_5d19d39f4d3e44489e00f426e8bb837a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GLMSELECT data=price",
+    "NOTE: PROC REG data=price",
+    "NOTE: DATA price"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_corr_stepwise_vif",
+  "source_file": "LAb3.sas",
+  "source_blob_sha": "fe6021a1fe454e6a499e6e83eaeadf55e0eb2168",
+  "source_commit": "93fbed5f80a83eb77973dcff31978d11e41e3112",
+  "notes": "PROC CORR + PROC REG stepwise/VIF selection section of LAb3.sas; mock 17-ticker price panel substituted for the analyst's own XLSX workbook (not in repo)."
+}

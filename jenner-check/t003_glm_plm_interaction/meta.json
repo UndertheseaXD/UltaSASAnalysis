@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_glm_plm_interaction",
+  "source_file": "LAb3.sas",
+  "source_blob_sha": "fe6021a1fe454e6a499e6e83eaeadf55e0eb2168",
+  "source_commit": "93fbed5f80a83eb77973dcff31978d11e41e3112",
+  "notes": "Second-order/interaction-term DATA step + PROC GLM/PROC PLM interaction effect-plot section of LAb3.sas (LULU*NKE, MGM*WYNN); same mock price panel substitution as t001."
+}

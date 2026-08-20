@@ -1,0 +1,55 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: ULTA
+
+
+Number of Observations Used: 30
+
+                                                   Stepwise Selection Summary                                                   
+
+    Step    Action    Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)      PRESS
+--------  --------  --------  -----------------  --------  --------  --------  --------  --------  --------  --------  ---------
+       1   Entered      LULU                  1    0.4712    0.4523  125.2916  125.7361  127.4722  128.0940    2.6747  1898.4223
+       2   Entered        RL                  2    0.5513    0.5181  122.3625  123.2856  125.6522  126.5661    0.3300  1825.2899
+       3   Entered      ETSY                  3    0.5893    0.5419  121.7083  123.3083  126.2442  127.3131    0.2700  1902.5994
+
+        Parameter Estimates        
+
+Parameter  Estimate  Standard Error
+---------  --------  --------------
+Intercept  96.12402        63.96854
+LULU        0.56316         0.20553
+RL          0.91114         0.41495
+
+R-Square            0.5513    Adj R-Sq            0.5181
+
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: ULTA                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   8      1981.31735    247.66467      4.15    0.0042
+Error                  21      1252.32740     59.63464                    
+Corrected Total        29      3233.64475                                 
+
+Root MSE           7.72235    R-Square            0.6127
+Dependent Mean     448.84867    Adj R-Sq            0.4652
+Coeff Var          1.72048
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  122.52984       120.69744      1.02    0.3216
+BBWI              1    0.06301         0.52663      0.12    0.9059
+ETSY              1    0.56832         0.55853      1.02    0.3205
+LULU              1    0.53254         0.25554      2.08    0.0496
+MGM               1    0.06797         0.60599      0.11    0.9118
+NKE               1   -0.59731         0.58916     -1.01    0.3222
+RL                1    0.79070         0.53078      1.49    0.1512
+WYNN              1    0.30939         0.58303      0.53    0.6012
+YUM               1   -0.05804         0.67318     -0.09    0.9321
+
