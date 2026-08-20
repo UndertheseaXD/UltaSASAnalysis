@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T12:56:32.926366+00:00",
+  "_captured_run_id": "r_98fba87db8e24c8cab97d64904fdcead",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CORR data=price",
+    "NOTE: PROC REG data=price",
+    "NOTE: DATA price"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

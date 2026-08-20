@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T12:56:32.926824+00:00",
+  "_captured_run_id": "r_d5b4ab1602d64bc5acccb4682a4308c5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA price_2",
+    "NOTE: PROC GLM data=price_2",
+    "NOTE: PROC PLM restore=GLMMODEL"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
